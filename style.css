@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    line-height: 1.6;
+}
+
+header {
+    background: #111;
+    color: white;
+    padding: 15px 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 85%;
+    margin: auto;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(to right, #4e73df, #1cc88a);
+    color: white;
+}
+.hero-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.hero-text {
+    max-width: 400px;
+}
+
+.hero-image img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid white;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    margin-top: 20px;
+    background: white;
+    color: black;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.skills-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skill {
+    background: #f4f4f4;
+    padding: 10px 20px;
+    border-radius: 20px;
+}
+
+.project-card {
+    background: #f9f9f9;
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 500px;
+    border-radius: 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+    }
+
+    nav ul {
+        flex-direction: column;
+        margin-top: 10px;
+    }
+
+    nav ul li {
+        margin: 10px 0;
+    }
+}
+#about{ 
+    background-color: cornflowerblue;
+}
+#skills{
+    background-color: cornflowerblue;
+}
+#projects{
+    background-color: cornflowerblue;
+}
+#contact{
+    background-color: cornflowerblue;
+}
+#one{
+    text-decoration: underline;
+    border: solid black;
+    display:inline;
+    background-color: #1cc88a;
+}
+#two{
+    text-decoration: underline;
+    border: solid black;
+    display:inline;background-color: #1cc88a;
+}
+#three{
+    text-decoration: underline;
+    border: solid black;
+    display:inline;
+    background-color: #1cc88a;
+}
+#four{
+    text-decoration: underline;
+    border: solid black;
+    display:inline;
+    background-color:springgreen;
+}
